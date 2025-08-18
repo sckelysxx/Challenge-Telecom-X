@@ -39,4 +39,3 @@ Este proyecto tiene como objetivo analizar un conjunto de datos de clientes para
 - Matplotlib  
 - Seaborn  
 - Jupyter Notebook (o Google Colab)
-- 
